@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440">
+<rect width="760" height="440" fill="#fff"/>
+<defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#36c7c7"/><stop offset="1" stop-color="#078ca0"/></linearGradient></defs>
+<path d="M102 163 Q260 95 388 135 Q520 84 650 156 Q566 205 482 220 Q340 246 205 210Z" fill="#d5b14b"/>
+<circle cx="385" cy="143" r="61" fill="#f4b51d"/>
+<g stroke="#e7a91c" stroke-width="8" stroke-linecap="round"><path d="M385 52V27M330 68L316 43M440 68L455 42M291 103L269 87M479 103L502 86M270 144H242M500 144H529"/></g>
+<path d="M99 166 Q170 128 275 158 Q331 179 375 164 Q448 142 517 157 Q598 170 656 139 Q620 216 520 231 Q383 258 272 218 Q180 184 99 166Z" fill="url(#water)"/>
+<path d="M202 178 Q290 157 342 181 L402 195 Q470 182 518 172 L596 177 Q555 219 482 231 Q365 249 285 215Z" fill="#8ba63a"/>
+<path d="M347 221 Q370 202 386 180 Q401 159 419 166 Q440 177 426 199 Q413 219 392 239" fill="none" stroke="#263e3b" stroke-width="28" stroke-linecap="round"/>
+<path d="M347 221 Q370 202 386 180 Q401 159 419 166 Q440 177 426 199 Q413 219 392 239" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="13 13"/>
+<g fill="#284f35"><path d="M506 148q-25-46 11-62q24-18 48 5q27-6 36 20q-5 28-36 37Z"/><path d="M543 147q-3 20-15 33h8q16-17 16-34Z"/></g>
+<path d="M545 144v41m0-24-25-17m25 13 24-20" stroke="#365b35" stroke-width="5" fill="none"/>
+<path d="M235 110q-18-19-40-9q15 2 23 16q9-8 17-7" fill="#172d36"/>
+<text x="380" y="319" text-anchor="middle" font-family="Brush Script MT, Segoe Script, cursive" font-size="83" font-style="italic" fill="#078fa7">Eyes</text>
+<text x="380" y="319" text-anchor="middle" dx="112" font-family="Brush Script MT, Segoe Script, cursive" font-size="83" font-style="italic" fill="#d59a17">Wide</text>
+<text x="380" y="319" text-anchor="middle" dx="280" font-family="Brush Script MT, Segoe Script, cursive" font-size="83" font-style="italic" fill="#078fa7">Open</text>
+<path d="M185 352h390" stroke="#078fa7" stroke-width="4"/>
+<text x="380" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="39" font-weight="700" letter-spacing="9" fill="#101820">TOURING</text>
+<path d="M220 415q160 43 320 0" stroke="#d59a17" stroke-width="5" fill="none"/>
+</svg>
