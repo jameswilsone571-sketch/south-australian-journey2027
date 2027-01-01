@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/fonts/playfair-display-400.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-400.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-300.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/lato-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --forest: #173d35;
+  --gold: #c5a46d;
+  --ivory: #f8f6f0;
+  --sandstone: #d8c7aa;
+  --charcoal: #292d2b;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  font-family: "Lato", "Inter", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.78;
+  color: var(--charcoal);
+  background: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--forest);
+  line-height: 1.18;
+  font-weight: 500;
+}
+
+::selection { background: #c5a46d; color: #173d35; }
+
+:focus-visible {
+  outline: 3px solid #c5a46d;
+  outline-offset: 3px;
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-sans text-[12px] md:text-[13px] font-medium uppercase tracking-[0.26em] text-gold;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-3 bg-gold text-forest font-sans font-semibold text-[13px] md:text-[14px] uppercase tracking-[0.16em] px-8 py-4 min-h-[56px] transition-all duration-300 ease-lux hover:bg-gold-light hover:-translate-y-0.5 shadow-card;
+  }
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center gap-3 border border-white/70 text-white font-sans font-semibold text-[13px] md:text-[14px] uppercase tracking-[0.16em] px-8 py-4 min-h-[56px] transition-all duration-300 ease-lux hover:bg-white hover:text-forest;
+  }
+  .btn-forest {
+    @apply inline-flex items-center justify-center gap-3 bg-forest text-ivory font-sans font-semibold text-[13px] md:text-[14px] uppercase tracking-[0.16em] px-8 py-4 min-h-[56px] transition-all duration-300 ease-lux hover:bg-forest-soft hover:-translate-y-0.5;
+  }
+  .btn-outline-forest {
+    @apply inline-flex items-center justify-center gap-3 border border-forest/45 text-forest font-sans font-semibold text-[13px] md:text-[14px] uppercase tracking-[0.16em] px-8 py-4 min-h-[56px] transition-all duration-300 ease-lux hover:bg-forest hover:text-ivory hover:border-forest;
+  }
+  .container-lux {
+    @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-12;
+  }
+  .section-pad {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+  .gold-rule {
+    @apply h-[1px] w-16 bg-gold;
+  }
+  .page-intro {
+    @apply relative overflow-hidden bg-forest text-ivory pt-36 pb-20 md:pt-44 md:pb-28;
+  }
+  .prose-lux p {
+    @apply text-[17px] md:text-[18px] leading-[1.85] text-charcoal/85 mb-6;
+  }
+  .image-zoom {
+    @apply transition-transform duration-[1200ms] ease-lux;
+  }
+  .group:hover .image-zoom {
+    transform: scale(1.045);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Subtle editorial grain/gradient overlays */
+.hero-scrim {
+  background: linear-gradient(180deg, rgba(11, 32, 27, 0.62) 0%, rgba(11, 32, 27, 0.32) 42%, rgba(11, 32, 27, 0.82) 100%);
+}
+.video-scrim {
+  background: linear-gradient(90deg, rgba(14, 38, 32, 0.86) 0%, rgba(14, 38, 32, 0.56) 55%, rgba(14, 38, 32, 0.38) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .group:hover .image-zoom { transform: none; }
+}
