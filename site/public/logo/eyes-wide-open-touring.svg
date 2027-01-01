@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440">
-<rect width="760" height="440" fill="#fff"/>
+
 <defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#36c7c7"/><stop offset="1" stop-color="#078ca0"/></linearGradient></defs>
 <path d="M102 163 Q260 95 388 135 Q520 84 650 156 Q566 205 482 220 Q340 246 205 210Z" fill="#d5b14b"/>
 <circle cx="385" cy="143" r="61" fill="#f4b51d"/>
