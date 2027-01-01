@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-5 text-[13px] text-ivory/55">
-          <p>© {new Date().getFullYear()} {BRAND.shortName}. Provisional brand identity for demonstration.</p>
+          <p>© {new Date().getFullYear()} {BRAND.shortName}.</p>
           <p className="font-display italic text-gold-light text-[15px]">{BRAND.tagline}</p>
         </div>
       </div>
