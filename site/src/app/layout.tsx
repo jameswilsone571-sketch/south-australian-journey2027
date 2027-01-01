@@ -5,27 +5,28 @@ import Footer from "@/components/Footer";
 import { BRAND } from "@/data/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.org"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://south-australian-journey2027.vercel.app"),
   title: {
-    default: "Boutique South Australia Tours | The South Australian Journey",
-    template: "%s | The South Australian Journey",
+    default: "Eyes Wide Open Touring | South Australia Tours",
+    template: "%s | Eyes Wide Open Touring",
   },
   description:
-    "A thoughtfully curated five-day boutique touring experience through South Australia's Clare Valley, Port Augusta, Eyre Peninsula, Port Lincoln, Coffin Bay and Whyalla. Discover more. Travel deeper.",
+    "Discover South Australia with Eyes Wide Open Touring. Explore the Clare Valley, Port Augusta, Eyre Peninsula, Port Lincoln, Coffin Bay and Whyalla on a thoughtfully curated touring experience.",
   keywords: [
+    "Eyes Wide Open Touring",
+    "South Australia tours",
     "boutique South Australia tours",
-    "South Australia luxury touring",
-    "five-day South Australia tour",
     "Eyre Peninsula touring",
     "Port Lincoln travel experiences",
     "Coffin Bay tours",
     "Clare Valley experiences",
     "regional South Australia tours",
   ],
+  icons: { icon: "/logo/eyes-wide-open-touring.svg", shortcut: "/logo/eyes-wide-open-touring.svg" },
   openGraph: {
-    title: "The South Australian Journey | Discover South Australia Beyond the Ordinary",
+    title: "Eyes Wide Open Touring | Discover South Australia",
     description:
-      "Five days. Four nights. A boutique journey through Clare Valley, the Eyre Peninsula, Port Lincoln, Coffin Bay and Whyalla.",
+      "A thoughtfully curated journey through Clare Valley, the Eyre Peninsula, Port Lincoln, Coffin Bay and Whyalla.",
     type: "website",
     locale: "en_AU",
     siteName: BRAND.shortName,
@@ -33,8 +34,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The South Australian Journey",
-    description: "A beautifully curated five-day journey through the heart of South Australia.",
+    title: "Eyes Wide Open Touring",
+    description: "Discover South Australia with Eyes Wide Open Touring.",
   },
   robots: { index: true, follow: true },
 };
