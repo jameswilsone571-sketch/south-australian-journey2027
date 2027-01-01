@@ -40,7 +40,7 @@ export default function Header() {
       }`}
     >
       <div className="container-lux flex items-center justify-between gap-4 h-[82px] lg:h-[94px]">
-        <Link href="/" aria-label="The South Australian Journey — Home" className="shrink-0 focus-visible:outline-offset-8">
+        <Link href="/" aria-label="Eyes Wide Open Touring — Home" className="shrink-0 focus-visible:outline-offset-8">
           <BrandLogo tone="light" layout="horizontal" showTagline={false} className="h-[48px] w-auto 2xl:h-[60px]" />
         </Link>
 
