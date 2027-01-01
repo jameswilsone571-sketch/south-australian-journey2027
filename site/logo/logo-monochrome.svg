@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 268" width="460" height="268" role="img" aria-label="The South Australian Journey">
+<g transform="translate(170,4) scale(1.0)">
+<defs><clipPath id="clips"><circle cx="60" cy="60" r="50"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#173D35" stroke-width="1.4"/>
+<circle cx="60" cy="60" r="51" fill="none" stroke="#173D35" stroke-width="0.5" opacity="0.55"/>
+<g clip-path="url(#clips)">
+<circle cx="60" cy="45" r="14" fill="#173D35"/>
+<path d="M 8 66 C 22 66, 30 53, 45 53 C 56 53, 64 63, 76 65 C 88 67, 98 61, 112 64 L 112 114 L 8 114 Z" fill="#173D35"/>
+<path d="M 8 66 C 22 66, 30 53, 45 53 C 56 53, 64 63, 76 65 C 88 67, 98 61, 112 64" fill="none" stroke="#173D35" stroke-width="1.1" opacity="0.9"/>
+<path d="M 42 112 C 48 96, 56 90, 57 76 C 58 66, 59 60, 59.5 54 L 62 54 C 61 61, 61 67, 60 76 C 58 91, 52 98, 49 112 Z" fill="#F8F6F0"/>
+<path d="M 72 80 C 82 78, 92 82, 104 79" fill="none" stroke="#173D35" stroke-width="0.7" opacity="0.5"/>
+<path d="M 74 87 C 84 85, 94 89, 106 86" fill="none" stroke="#173D35" stroke-width="0.7" opacity="0.32"/>
+</g></g>
+<text x="230" y="158" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="4" fill="#173D35">THE SOUTH AUSTRALIAN</text>
+<text x="230" y="206" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="46" letter-spacing="5" fill="#173D35">JOURNEY</text>
+<line x1="120" y1="220" x2="340" y2="220" stroke="#173D35" stroke-width="0.8" opacity="0.65"/>
+<text x="230" y="242" text-anchor="middle" font-family="'Inter', 'Lato', Arial, sans-serif" font-size="10" letter-spacing="1.4" fill="#173D35">DISCOVER MORE · TRAVEL DEEPER · EXPERIENCE SOUTH AUSTRALIA</text>
+</svg>
