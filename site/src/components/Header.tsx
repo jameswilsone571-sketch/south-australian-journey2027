@@ -41,7 +41,7 @@ export default function Header() {
     >
       <div className="container-lux flex items-center justify-between gap-4 h-[82px] lg:h-[94px]">
         <Link href="/" aria-label="Eyes Wide Open Touring — Home" className="shrink-0 focus-visible:outline-offset-8">
-          <BrandLogo tone="light" layout="horizontal" showTagline={false} className="h-[48px] w-auto 2xl:h-[60px]" />
+          <BrandLogo tone="light" layout="horizontal" showTagline={false} className="h-[62px] w-[108px] sm:h-[68px] sm:w-[120px] lg:h-[76px] lg:w-[132px] 2xl:h-[80px] 2xl:w-[140px]" />
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden xl:flex items-center gap-3.5 2xl:gap-6">
